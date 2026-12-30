@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flomerz: helping store owners fix failed searches | Saipal Shahi</title>
+  <meta name="description" content="How I designed a Shopify app that shows store owners where search is failing and helps them fix it.">
+  <meta property="og:title" content="Flomerz: helping store owners fix failed searches | Saipal Shahi">
+  <meta property="og:description" content="How I designed a Shopify app that shows store owners where search is failing and helps them fix it.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion")</script>
+  <script src="js/motion.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="name" href="index.html">Saipal Shahi</a>
+    <nav aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="cv.html">CV</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="case-head wrap">
+      <h1>Flomerz: helping store owners fix failed searches</h1>
+      <p class="lead">A shopper searches "cold". The store sells jackets, but basic search finds nothing. The shopper leaves, and the store owner never finds out.</p>
+      <p class="lead">I designed Flomerz, a Shopify app that uses AI to find the jacket and shows store owners where search is failing.</p>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Sole product designer</dd></div>
+        <div><dt>Time</dt><dd>Feb 2026 – now</dd></div>
+        <div><dt>Team</dt><dd>PM, business team, engineers</dd></div>
+        <div><dt>Status</dt><dd>On the Shopify App Store</dd></div>
+      </dl>
+    </div>
+
+    <div class="shots hero wrap">
+      <figure>
+        <a href="images/flomerz-search-preview.webp"><img src="images/flomerz-search-preview.webp" width="1440" height="1024" alt="Search Preview: a search for winter jacket, with each result showing its rank, score and match type"></a>
+      </figure>
+    </div>
+
+    <div class="text wrap">
+      <h2>The challenge</h2>
+      <p>Store owners are busy, and many are not technical. AI gives them search results, but not the reason behind them.</p>
+      <p class="question">How could I help them fix search without making them learn AI?</p>
+
+      <h2>I designed the big picture, then cut it down</h2>
+      <p>When I joined, nobody had decided what to build. The director asked me to research and design the best full product first.</p>
+      <p>I studied competitors and their merchant reviews. Then I walked the director, co-founder, PM and business team through the full design, and they chose what to build first.</p>
+      <p>I redesigned version 1 around that smaller scope: what merchants would need most and what we could build quickly.</p>
+      <p>Revenue numbers, shopper locations, traffic sources and a Product Insights page all came out. The app also moved from its own layout into Shopify's admin, where store owners already work.</p>
+    </div>
+
+    <div class="shots two wrap">
+      <figure>
+        <figcaption>Before: the full design</figcaption>
+        <a href="images/flomerz-dashboard-full.webp"><img src="images/flomerz-dashboard-full.webp" width="1920" height="1832" alt="The first full dashboard design with revenue, locations and traffic sources" loading="lazy"></a>
+      </figure>
+      <figure>
+        <figcaption>After: version 1, inside Shopify</figcaption>
+        <a href="images/flomerz-dashboard-v1.webp"><img src="images/flomerz-dashboard-v1.webp" width="1440" height="1368" alt="The smaller version 1 dashboard inside Shopify admin" loading="lazy"></a>
+      </figure>
+    </div>
+
+    <div class="text wrap">
+      <h2>Three decisions</h2>
+      <h3>1. Show the fix, not only the number</h3>
+      <p>A chart can say that searches failed. It does not say what to do next.</p>
+      <p>My first design had only a small "Fix" link. The next one suggested a single answer, such as mapping "iPhone 15 Pro" to "iPhone 15".</p>
+      <p>But AI cannot always know the right answer. So version 1 lets the store owner choose: add a synonym or pin a product.</p>
+      <p>We also moved failed searches lower on the dashboard. Store owners now see total searches and clicks first, then what needs fixing. Opening the app to a list of failures could feel discouraging.</p>
+      <p><strong>What we gave up:</strong> one-click fixing. The store owner has one more choice to make, and failed searches are easier to miss.</p>
+    </div>
+
+    <div class="shots three wrap">
+      <figure>
+        <figcaption>1. A small Fix link</figcaption>
+        <a href="images/flomerz-fix-1.webp"><img src="images/flomerz-fix-1.webp" width="474" height="353" alt="A list of failed searches, each with a small Fix link" loading="lazy"></a>
+      </figure>
+      <figure>
+        <figcaption>2. One suggested answer</figcaption>
+        <a href="images/flomerz-fix-2.webp"><img src="images/flomerz-fix-2.webp" width="890" height="389" alt="Failed searches, each with one suggested answer" loading="lazy"></a>
+      </figure>
+      <figure>
+        <figcaption>3. The store owner chooses</figcaption>
+        <a href="images/flomerz-fix-3.webp"><img src="images/flomerz-fix-3.webp" width="392" height="426" alt="Failed searches with a menu offering Pinned Product and Add Synonym" loading="lazy"></a>
+      </figure>
+    </div>
+
+    <div class="text wrap">
+      <h3>2. Test it before shoppers see it</h3>
+      <p>In Search Preview, store owners search their own store and see what shoppers would see. Each result shows its score and why it matched.</p>
+      <p><strong>What we gave up:</strong> testing sits in its own tab, not beside every setting.</p>
+
+      <h3>3. Give the preview more room</h3>
+      <p>Shopify shows our app inside its own frame. A four-column store preview got cropped there and looked broken.</p>
+      <p>I could not make the frame bigger. I added a Full Preview button that shows the real store width, with a short tip explaining why.</p>
+      <p><strong>What we gave up:</strong> settings are hidden while previewing.</p>
+    </div>
+
+    <div class="shots two wrap">
+      <figure>
+        <figcaption>Small preview beside the settings</figcaption>
+        <a href="images/flomerz-preview-small.webp"><img src="images/flomerz-preview-small.webp" width="1440" height="911" alt="A small store preview beside the search widget settings" loading="lazy"></a>
+      </figure>
+      <figure>
+        <figcaption>Full Preview</figcaption>
+        <a href="images/flomerz-preview-full.webp"><img src="images/flomerz-preview-full.webp" width="1440" height="911" alt="The full width store preview with settings hidden" loading="lazy"></a>
+      </figure>
+    </div>
+
+    <div class="text wrap">
+      <h2>Then a real store got stuck</h2>
+      <p>The owner of an electronics store installed Flomerz easily. Setup said "ready", but when he turned search on and tried it, his store still showed its old search.</p>
+      <p>His store used a theme that our app could not work with. Setup never checked for this, and there was no way to contact us.</p>
+      <p>The team worked on support for his theme, and he will be our first free customer. I designed a safety net so the next store does not get stuck:</p>
+      <ul>
+        <li><strong>Theme check:</strong> setup asks which theme the store uses and offers help if we do not support it.</li>
+        <li><strong>Help everywhere:</strong> feature pages explain how things work and give a way to contact us.</li>
+      </ul>
+      <p>The PM has reviewed this design. It is waiting for approval and is not built yet, so I cannot say it works.</p>
+    </div>
+
+    <div class="shots two wrap">
+      <figure>
+        <figcaption>Before: setup says ready, with no theme check</figcaption>
+        <a href="images/flomerz-setup-before.webp"><img src="images/flomerz-setup-before.webp" width="1440" height="911" alt="The original last setup step, which says the AI engine is ready" loading="lazy"></a>
+      </figure>
+      <figure>
+        <figcaption>Proposed: choose a theme or get help</figcaption>
+        <a href="images/flomerz-setup-after.webp"><img src="images/flomerz-setup-after.webp" width="1440" height="911" alt="The proposed setup step for choosing a theme or contacting the team" loading="lazy"></a>
+      </figure>
+    </div>
+
+    <div class="text wrap">
+      <h2>What I designed next</h2>
+      <p><strong>Filters that fit the page.</strong> Version 1 used one filter list for the whole store, so shoppers could see filters that made no sense for the products in front of them. Now each collection can have its own filters, picked from one shared list.</p>
+      <p><strong>Search with a photo.</strong> Some things are hard to describe in words. A shopper can add a photo, pick the item in it, and see similar products.</p>
+    </div>
+
+    <div class="shots three phones wrap">
+      <figure>
+        <figcaption>1. Add a photo</figcaption>
+        <a href="images/flomerz-photo-1.webp"><img src="images/flomerz-photo-1.webp" width="393" height="854" alt="A phone screen for uploading or taking a photo" loading="lazy"></a>
+      </figure>
+      <figure>
+        <figcaption>2. Pick the item</figcaption>
+        <a href="images/flomerz-photo-2.webp"><img src="images/flomerz-photo-2.webp" width="393" height="854" alt="A photo with a box around the blazer to search for" loading="lazy"></a>
+      </figure>
+      <figure>
+        <figcaption>3. See the progress</figcaption>
+        <a href="images/flomerz-photo-3.webp"><img src="images/flomerz-photo-3.webp" width="393" height="854" alt="A loading screen showing three steps of the search" loading="lazy"></a>
+      </figure>
+    </div>
+
+    <div class="text wrap">
+      <h2>Where it is now</h2>
+      <p>Version 1 is on the Shopify App Store. The next phase is designed.</p>
+      <p>With only one store joining, it is too early to show results. As more stores join, I will measure time to the first successful search, support requests, and uninstalls on day one.</p>
+
+      <h2>What I learned</h2>
+      <p>One real user taught me more than many internal reviews. When something fails, tell people what happened and give them a way out.</p>
+      <p class="link"><a href="index.html#work">See my other work</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>Saipal Shahi, Kathmandu</p>
+  </footer>
+</body>
+</html>
