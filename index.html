@@ -16,6 +16,37 @@
       property="og:description"
       content="Product designer in Kathmandu. I help companies turn ideas into working products: research, design and frontend."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://saipalshahi.netlify.app/" />
+    <meta property="og:site_name" content="Saipal Shahi" />
+    <meta
+      property="og:image"
+      content="https://saipalshahi.netlify.app/images/og-image.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Saipal Shahi, Product Designer, Kathmandu, next to a Flomerz AI Search screenshot"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Saipal Shahi, product designer in Kathmandu"
+    />
+    <meta
+      name="twitter:description"
+      content="Product designer in Kathmandu. I help companies turn ideas into working products: research, design and frontend."
+    />
+    <meta
+      name="twitter:image"
+      content="https://saipalshahi.netlify.app/images/og-image.jpg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Saipal Shahi, Product Designer, Kathmandu, next to a Flomerz AI Search screenshot"
+    />
+    <link rel="canonical" href="https://saipalshahi.netlify.app/" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/style.css" />
     <script>
@@ -32,14 +63,14 @@
         <a href="#work">Work</a>
         <a href="#about">About</a>
         <a href="cv.html">CV</a>
-        <a href="#contact">Contact</a>
       </nav>
+      <a class="btn btn-solid header-cta" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=saipal.designer@gmail.com" target="_blank" rel="noopener">Contact</a>
     </header>
 
     <main id="main">
       <section class="intro wrap">
         <h1>
-          I help business turn messy ideas into working products: research,
+          I help businesses turn messy ideas into working products: research,
           design and frontend with the help of AI.
         </h1>
         <p>
@@ -50,84 +81,93 @@
         </p>
       </section>
 
-      <section id="work" class="wrap" aria-label="Work">
-        <article class="project">
-          <a
-            class="project-image framed"
-            href="flomerz.html"
-            aria-label="Read the Flomerz case study"
-          >
-            <img
-              src="images/flomerz-search-preview.webp"
-              width="1440"
-              height="1024"
-              alt="Flomerz Search Preview showing ranked results for winter jacket"
-            />
-          </a>
-          <div class="project-text">
-            <div>
-              <h3>Flomerz</h3>
+      <section id="work" class="work wrap" aria-label="Work">
+        <h2 class="work-heading">Case studies</h2>
+        <div class="cards-lg">
+          <article class="card card-lg">
+            <div class="card-text">
               <p class="meta">Shopify app, 2026</p>
-            </div>
-            <div>
+              <h3>Flomerz</h3>
               <p>
                 Store owners could not see why search failed or how to fix it. I
                 designed an app that shows them both.
               </p>
-              <p class="link"><a href="flomerz.html">Read the case study</a></p>
             </div>
-          </div>
-        </article>
+            <a
+              class="card-image crop-flomerz"
+              href="flomerz.html"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src="images/flomerz-search-preview.webp"
+                width="1440"
+                height="1024"
+                alt=""
+              />
+            </a>
+            <div class="card-actions">
+              <a class="btn btn-solid" href="flomerz.html">Read the case study</a>
+            </div>
+          </article>
 
-        <article class="project">
-          <a
-            class="project-image framed"
-            href="try-on.html"
-            aria-label="Read the virtual try-on case study"
-          >
-            <img
-              src="images/tryon-result.webp"
-              width="1037"
-              height="714"
-              alt="Try-on result comparing a photo before and after, with a denim jacket"
-              loading="lazy"
-            />
-          </a>
-          <div class="project-text">
-            <div>
-              <h3>Virtual try-on</h3>
+          <article class="card card-lg">
+            <div class="card-text">
               <p class="meta">Live demo, 2026</p>
-            </div>
-            <div>
+              <h3>Virtual try-on</h3>
               <p>
                 Add one photo and see yourself wearing the clothes. I designed
                 it and built the demo store.
               </p>
-              <p class="link">
-                <a href="try-on.html">Read the case study</a> &nbsp;
-                <a href="https://tryoutfit.flomerz.com/men">Try the demo</a>
-              </p>
             </div>
-          </div>
-        </article>
-
-        <div class="project pair">
-          <article>
             <a
-              class="project-image phone"
+              class="card-image crop-left"
+              href="try-on.html"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src="images/tryon-result.webp"
+                width="1037"
+                height="714"
+                alt=""
+                loading="lazy"
+              />
+            </a>
+            <div class="card-actions">
+              <a class="btn btn-solid" href="try-on.html">Read the case study</a>
+              <a
+                class="btn btn-outline"
+                href="https://tryoutfit.flomerz.com/men"
+                target="_blank"
+                rel="noopener"
+                >Try the demo</a
+              >
+            </div>
+          </article>
+        </div>
+
+        <h2 class="work-heading more">More work</h2>
+        <div class="cards-sm">
+          <article class="card card-sm">
+            <a
+              class="card-image phone"
               href="https://play.google.com/store/apps/details?id=com.app.rilox"
-              aria-label="See RiloxGo on Google Play"
+              target="_blank"
+              rel="noopener"
+              tabindex="-1"
+              aria-hidden="true"
             >
               <img
                 src="images/riloxgo-map.webp"
                 width="332"
                 height="708"
-                alt="RiloxGo home screen with a map of Kathmandu and the nearest rental branch"
+                alt=""
                 loading="lazy"
               />
             </a>
-            <h3>RiloxGo</h3>
             <p class="meta">Android app, 2025</p>
+            <h3>RiloxGo</h3>
             <p>
               An electric scooter rental app. I designed the map for finding a
               branch and the booking steps, from choosing a package to paying
@@ -136,26 +176,32 @@
             <p class="link">
               <a
                 href="https://play.google.com/store/apps/details?id=com.app.rilox"
+                target="_blank"
+                rel="noopener"
                 >See it on Google Play</a
               >
             </p>
           </article>
-          <article>
+
+          <article class="card card-sm">
             <a
-              class="project-image phone"
+              class="card-image phone"
               href="https://play.google.com/store/apps/details?id=com.app.lifeordo"
-              aria-label="See LifeOrdo on Google Play"
+              target="_blank"
+              rel="noopener"
+              tabindex="-1"
+              aria-hidden="true"
             >
               <img
                 src="images/lifeordo-home.webp"
                 width="332"
                 height="708"
-                alt="LifeOrdo home screen with today's habits and progress"
+                alt=""
                 loading="lazy"
               />
             </a>
-            <h3>LifeOrdo</h3>
             <p class="meta">Android app, 2025</p>
+            <h3>LifeOrdo</h3>
             <p>
               An app for daily tasks and habits. I designed the home screen,
               habit streaks, badges and the reminders that warn you before a
@@ -164,42 +210,37 @@
             <p class="link">
               <a
                 href="https://play.google.com/store/apps/details?id=com.app.lifeordo"
+                target="_blank"
+                rel="noopener"
                 >See it on Google Play</a
               >
             </p>
           </article>
-        </div>
 
-        <article class="project">
-          <div class="project-image framed">
-            <img
-              src="images/pragyan-documents.webp"
-              width="1165"
-              height="540"
-              alt="Pragyan Docs workspace with folders, recent files and a review tab"
-              loading="lazy"
-            />
-          </div>
-          <div class="project-text">
-            <div>
-              <h3>Pragyan Docs</h3>
-              <p class="meta">Freelance, 2026</p>
+          <article class="card card-sm">
+            <div class="card-image crop-pragyan">
+              <img
+                src="images/pragyan-documents.webp"
+                width="1165"
+                height="540"
+                alt="Pragyan Docs workspace with Branch Documents, folders and a review tab"
+                loading="lazy"
+              />
             </div>
-            <div>
-              <p>
-                The document system of Agricultural Development Bank. I
-                redesigned the folder pages, as a list and as a grid, and the
-                document details page.
-              </p>
-              <p class="link">
-                <a
-                  href="mailto:saipal.designer@gmail.com?subject=Pragyan%20Docs"
-                  >Email me for a walkthrough</a
-                >
-              </p>
-            </div>
-          </div>
-        </article>
+            <p class="meta">Freelance, 2026</p>
+            <h3>Pragyan Docs</h3>
+            <p>
+              The document system of Agricultural Development Bank. I
+              redesigned the folder pages, as a list and as a grid, and the
+              document details page.
+            </p>
+            <p class="link">
+              <a href="mailto:saipal.designer@gmail.com?subject=Pragyan%20Docs"
+                >Email me for a walkthrough</a
+              >
+            </p>
+          </article>
+        </div>
       </section>
 
       <section id="about" class="section wrap">
@@ -216,6 +257,10 @@
             developers, and I can turn my own designs into frontend code with
             the help of AI tools.
           </p>
+          <p class="skills-line">
+            SaaS dashboards, Shopify apps, mobile apps, design systems, Figma
+            prototyping
+          </p>
         </div>
       </section>
 
@@ -226,11 +271,19 @@
             <strong>Flomerz, Lalitpur</strong
             ><span class="when">Feb 2026 – now</span
             ><span>Product Designer</span>
+            <p class="note">
+              The only designer on a Shopify AI search app. I did the research,
+              merchant dashboard and design system.
+            </p>
           </li>
           <li>
             <strong>Everestwalk Group, Kathmandu</strong
             ><span class="when">Jul 2025 – Jan 2026</span
             ><span>UI/UX Designer</span>
+            <p class="note">
+              Designed Hivelaya, RiloxGo, LifeOrdo and Groease end to end, and
+              supported UI work on two other products.
+            </p>
           </li>
           <li>
             <strong>Envision Tech, Kathmandu</strong
@@ -239,22 +292,43 @@
         </ul>
       </section>
 
-      <section id="contact" class="section wrap">
-        <h2>Contact</h2>
-        <div>
-          <p>
-            Email is the best way to reach me:
-            <a href="mailto:saipal.designer@gmail.com"
-              >saipal.designer@gmail.com</a
-            >
-          </p>
-          <p><a href="https://www.linkedin.com/in/saipalshahi/">LinkedIn</a></p>
-        </div>
+      <section class="section wrap" aria-label="Testimonial">
+        <figure class="quote">
+          <svg class="quote-mark" viewBox="0 0 32 24" width="32" height="24" aria-hidden="true">
+            <path d="M0 24V14.4C0 6.1 4.6 1.3 12.2 0l1.4 3.4C9.4 4.7 7.4 7.4 7.2 11H13v13H0zm18.4 0V14.4C18.4 6.1 23 1.3 30.6 0L32 3.4c-4.2 1.3-6.2 4-6.4 7.6h5.8v13H18.4z" />
+          </svg>
+          <blockquote>
+            <p>
+              He handled end-to-end UI/UX design for platforms such as
+              Hivelaya, Rilox, LifeOrdo, and Groease…
+            </p>
+          </blockquote>
+          <figcaption>Everestwalk Group</figcaption>
+        </figure>
       </section>
+
     </main>
 
-    <footer class="site-footer wrap">
-      <p>Saipal Shahi, Kathmandu</p>
+    <footer id="contact" class="site-footer contact-footer wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <div>
+        <p class="footer-name">Saipal Shahi</p>
+        <p>Product designer, Kathmandu</p>
+      </div>
+      <ul class="footer-links">
+        <li>
+          <a href="mailto:saipal.designer@gmail.com">saipal.designer@gmail.com</a>
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com/in/saipalshahi/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+        </li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
     </footer>
   </body>
 </html>

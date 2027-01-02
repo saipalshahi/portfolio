@@ -7,10 +7,24 @@
   <meta name="description" content="How I designed and built a demo store where one photo shows you wearing the clothes.">
   <meta property="og:title" content="Virtual try-on: see it on you before you buy | Saipal Shahi">
   <meta property="og:description" content="How I designed and built a demo store where one photo shows you wearing the clothes.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://saipalshahi.netlify.app/try-on.html">
+  <meta property="og:site_name" content="Saipal Shahi">
+  <meta property="og:image" content="https://saipalshahi.netlify.app/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Saipal Shahi, Product Designer, Kathmandu, next to a Flomerz AI Search screenshot">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Virtual try-on: see it on you before you buy | Saipal Shahi">
+  <meta name="twitter:description" content="How I designed and built a demo store where one photo shows you wearing the clothes.">
+  <meta name="twitter:image" content="https://saipalshahi.netlify.app/images/og-image.jpg">
+  <meta name="twitter:image:alt" content="Saipal Shahi, Product Designer, Kathmandu, next to a Flomerz AI Search screenshot">
+  <link rel="canonical" href="https://saipalshahi.netlify.app/try-on.html">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion")</script>
   <script src="js/motion.js" defer></script>
+  <script src="js/case.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -20,21 +34,31 @@
       <a href="index.html#work">Work</a>
       <a href="index.html#about">About</a>
       <a href="cv.html">CV</a>
-      <a href="index.html#contact">Contact</a>
     </nav>
+    <a class="btn btn-solid header-cta" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=saipal.designer@gmail.com" target="_blank" rel="noopener">Contact</a>
   </header>
 
   <main id="main">
     <div class="case-head wrap">
       <h1>Virtual try-on: see it on you before you buy</h1>
       <p class="lead">Online, you can see a jacket. You cannot see how it looks on you. I designed and built a demo store where you add one photo and see yourself wearing it.</p>
-      <p class="lead"><a class="button" href="https://tryoutfit.flomerz.com/men">Try the live demo</a></p>
+      <p class="demo-cta"><a class="btn btn-solid" href="https://tryoutfit.flomerz.com/men" target="_blank" rel="noopener">Try the live demo</a> <span class="demo-note">The demo currently stores uploaded photos on our servers.</span></p>
       <dl class="facts">
         <div><dt>Role</dt><dd>Product designer, frontend with AI tools</dd></div>
         <div><dt>Company</dt><dd>Flomerz</dd></div>
         <div><dt>Team</dt><dd>PM, AI and frontend developers</dd></div>
         <div><dt>Status</dt><dd>Live demo, men's tops</dd></div>
       </dl>
+      <div class="summary">
+        <div>
+          <p class="summary-label">Problem</p>
+          <p>Online, you can see a jacket. You cannot see how it looks on you.</p>
+        </div>
+        <div>
+          <p class="summary-label">What I did</p>
+          <p>I kept the form, but made it optional. Now you need only a photo and a fit.</p>
+        </div>
+      </div>
     </div>
 
     <div class="shots hero wrap">
@@ -43,137 +67,225 @@
       </figure>
     </div>
 
-    <div class="text wrap">
-      <h2>My first version asked too much</h2>
-      <p>To get a good fit, I thought we needed to know the body first. So my first design had a three-step form before the result. It asked for things like height, weight and body shape.</p>
-      <p>But a shopper has seen nothing yet at that point. Every question is one more reason to leave.</p>
-      <p class="question">How little can we ask before showing the result?</p>
+    <div class="case-sections">
+      <nav class="case-nav" aria-label="On this page">
+        <ul>
+          <li><a href="#first-version">First version</a></li>
+          <li><a href="#show-first">Show first, ask later</a></li>
+          <li><a href="#form">The optional form</a></li>
+          <li><a href="#after">After the result</a></li>
+          <li><a href="#phone">On a phone</a></li>
+          <li><a href="#removed">What we removed</a></li>
+          <li><a href="#real-people">Real people tried it</a></li>
+          <li><a href="#photo">Your photo</a></li>
+          <li><a href="#built">How I built it</a></li>
+          <li><a href="#now">Where it is now</a></li>
+          <li><a href="#learned">What I learned</a></li>
+        </ul>
+      </nav>
 
-      <h2>Show first, ask later</h2>
-      <p>Our AI already gave good results from the photo alone. So I kept the form, but made it optional. Now you need only a photo and a fit.</p>
+      <section id="first-version" class="band">
+        <div class="band-inner">
+          <div class="text">
+            <h2>My first version asked too much</h2>
+            <p>To get a good fit, I thought we needed to know the body first. So my first design had a three-step form before the result. It asked for things like height, weight and body shape.</p>
+            <p>But a shopper has seen nothing yet at that point. Every question is one more reason to leave.</p>
+            <p class="question">How little can we ask before showing the result?</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="show-first" class="band grey">
+        <div class="band-inner">
+          <div class="text">
+            <h2>Show first, ask later</h2>
+            <p>Our AI already gave good results from the photo alone. So I kept the form, but made it optional. Now you need only a photo and a fit.</p>
+          </div>
+          <div class="shots three">
+            <figure>
+              <figcaption>1. Add a photo</figcaption>
+              <a href="images/tryon-photo.webp"><img src="images/tryon-photo.webp" width="637" height="714" alt="Photo step with one good example and three bad ones: too close, too dark and blurry" loading="lazy"></a>
+            </figure>
+            <figure>
+              <figcaption>2. Choose a fit</figcaption>
+              <a href="images/tryon-fit.webp"><img src="images/tryon-fit.webp" width="637" height="714" alt="Fit step with tight, average and loose, and an optional Add details button" loading="lazy"></a>
+            </figure>
+            <figure>
+              <figcaption>3. Wait for your look</figcaption>
+              <a href="images/tryon-loading.webp"><img src="images/tryon-loading.webp" width="637" height="714" alt="Loading screen with a progress bar and three stages" loading="lazy"></a>
+            </figure>
+          </div>
+          <div class="text after-shots">
+            <ul>
+              <li><strong>Photo:</strong> the demo does not check photo quality, so we show good and bad examples first.</li>
+              <li><strong>Fit:</strong> Average is already selected, so you can go straight to Try on.</li>
+              <li><strong>Loading:</strong> a result takes time, so the screen shows progress and what is happening.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="form" class="band">
+        <div class="band-inner">
+          <div class="text">
+            <h2>The form is there if you want it</h2>
+            <p>For a more accurate fit, press Add details. You can do it before the first result or after it.</p>
+          </div>
+          <div class="shots three">
+            <figure>
+              <figcaption>Height and weight</figcaption>
+              <a href="images/tryon-form-1.webp"><img src="images/tryon-form-1.webp" width="636" height="715" alt="Optional step 1 of 2: height and weight as ranges, with links to enter exact numbers" loading="lazy"></a>
+            </figure>
+            <figure>
+              <figcaption>Belly and chest</figcaption>
+              <a href="images/tryon-form-2.webp"><img src="images/tryon-form-2.webp" width="636" height="715" alt="Optional step 2 of 2: pictures of belly and chest shapes to pick from" loading="lazy"></a>
+            </figure>
+            <figure>
+              <figcaption>Saved</figcaption>
+              <a href="images/tryon-form-3.webp"><img src="images/tryon-form-3.webp" width="636" height="715" alt="Fit step showing the saved height, weight and fit, with an Edit button" loading="lazy"></a>
+            </figure>
+          </div>
+          <div class="text after-shots">
+            <p>Many people do not know their exact numbers, so ranges are enough. For belly and chest, you pick a picture. You can skip both steps, and edit your answers later.</p>
+          </div>
+          <p class="gave-up"><strong>What we gave up:</strong> the first result may use less information, so some people may need a second try.</p>
+        </div>
+      </section>
+
+      <section id="after" class="band grey">
+        <div class="band-inner">
+          <div class="text">
+            <h2>After the result</h2>
+            <p>You can drag a slider to compare before and after, or change your photo. You can also try another product without uploading again.</p>
+          </div>
+          <div class="shots three">
+            <figure>
+              <figcaption>Try another product</figcaption>
+              <a href="images/tryon-another.webp"><img src="images/tryon-another.webp" width="475" height="640" alt="Panel to pick another product and try it on the same photo" loading="lazy"></a>
+            </figure>
+            <figure>
+              <figcaption>Say what looks wrong</figcaption>
+              <a href="images/tryon-feedback.webp"><img src="images/tryon-feedback.webp" width="475" height="640" alt="Feedback panel with Looks right and Looks off, and eight reasons to pick from" loading="lazy"></a>
+            </figure>
+            <figure>
+              <figcaption>Share the look</figcaption>
+              <a href="images/tryon-share.webp"><img src="images/tryon-share.webp" width="475" height="640" alt="Panel to share the image, download it or copy a link" loading="lazy"></a>
+            </figure>
+          </div>
+          <div class="text after-shots">
+            <p>AI makes mistakes, so every result asks if it looks right. If not, you can pick a reason. "I don't like it" is hard to fix. "Face altered" tells the AI team where to look.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="phone" class="band">
+        <div class="band-inner">
+          <div class="text">
+            <h2>On a phone</h2>
+            <p>It is the same flow, but the layout changes to fit a small screen.</p>
+            <ul>
+              <li><strong>Store:</strong> one product per row, not four, so the clothes stay easy to see.</li>
+              <li><strong>Try-on:</strong> the popup fills the whole screen, and the main button stays at the bottom.</li>
+              <li><strong>Result:</strong> your look comes first, with the other options below it.</li>
+            </ul>
+          </div>
+          <div class="shots three phones">
+            <figure>
+              <figcaption>Store</figcaption>
+              <a href="images/tryon-phone-store.webp"><img src="images/tryon-phone-store.webp" width="780" height="1686" alt="Demo store on a phone, with one product per row" loading="lazy"></a>
+            </figure>
+            <figure>
+              <figcaption>Choose a fit</figcaption>
+              <a href="images/tryon-phone-fit.webp"><img src="images/tryon-phone-fit.webp" width="780" height="1686" alt="Fit step filling the phone screen, with the Try on button at the bottom" loading="lazy"></a>
+            </figure>
+            <figure>
+              <figcaption>Result</figcaption>
+              <a href="images/tryon-phone-result.webp"><img src="images/tryon-phone-result.webp" width="780" height="1686" alt="Before and after result on a phone, with other products below it" loading="lazy"></a>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="removed" class="band grey">
+        <div class="band-inner">
+          <div class="text">
+            <h2>What we removed</h2>
+            <p>Early designs had size and color options. The AI did not use size yet, and we had no color data. A choice that changes nothing breaks trust, so we took both out.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="real-people" class="band highlight">
+        <div class="band-inner">
+          <div class="text">
+            <h2>Then real people tried it</h2>
+            <p>Several people tested the demo. Some of the results for women were bad.</p>
+            <p>A bad picture of a shirt is a small problem. A bad picture of your own body is not. We turned off women's products while the AI team improves them, and the demo now offers men's tops only.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="photo" class="band grey">
+        <div class="band-inner">
+          <div class="text">
+            <h2>Your photo should stay yours</h2>
+            <p>People give us a photo of their body, so where it goes matters. The first demo stored photos on our servers.</p>
+            <p>We decided to change that. We will delete the photo from our servers and keep a copy only in your own browser. You can still try another product without uploading again.</p>
+          </div>
+          <p class="gave-up"><strong>What we give up:</strong> the AI team can no longer use these photos to improve results.</p>
+        </div>
+      </section>
+
+      <section id="built" class="band">
+        <div class="band-inner">
+          <div class="text">
+            <h2>How I built it</h2>
+            <p>A frontend developer set up the project structure. I built the rest step by step with AI tools, then fixed problems as they came up.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="now" class="band grey">
+        <div class="band-inner">
+          <div class="text">
+            <h2>Where it is now</h2>
+            <p>The demo is live. A result takes about 15 to 45 seconds, depending on the photo.</p>
+            <p>The photo storage change is decided, but not live yet.</p>
+            <p>I do not have usage numbers yet. Next I want to measure how many people who open try-on reach a result, and how many of them add body details. That will show if making the form optional was right.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="learned" class="band">
+        <div class="band-inner">
+          <div class="text">
+            <h2>What I learned</h2>
+            <p>People give more when they have seen something worth improving. Show the value first, then ask.</p>
+            <p class="link"><a href="https://tryoutfit.flomerz.com/men" target="_blank" rel="noopener">Try the live demo</a> <span class="demo-note">The demo currently stores uploaded photos on our servers.</span></p>
+            <p class="link"><a href="index.html#work">See my other work</a></p>
+          </div>
+        </div>
+      </section>
     </div>
 
-    <div class="shots three wrap">
-      <figure>
-        <figcaption>1. Add a photo</figcaption>
-        <a href="images/tryon-photo.webp"><img src="images/tryon-photo.webp" width="637" height="714" alt="Photo step with one good example and three bad ones: too close, too dark and blurry" loading="lazy"></a>
-      </figure>
-      <figure>
-        <figcaption>2. Choose a fit</figcaption>
-        <a href="images/tryon-fit.webp"><img src="images/tryon-fit.webp" width="637" height="714" alt="Fit step with tight, average and loose, and an optional Add details button" loading="lazy"></a>
-      </figure>
-      <figure>
-        <figcaption>3. Wait for your look</figcaption>
-        <a href="images/tryon-loading.webp"><img src="images/tryon-loading.webp" width="637" height="714" alt="Loading screen with a progress bar and three stages" loading="lazy"></a>
-      </figure>
-    </div>
-
-    <div class="text wrap">
-      <ul>
-        <li><strong>Photo:</strong> the demo does not check photo quality, so we show good and bad examples first.</li>
-        <li><strong>Fit:</strong> Average is already selected, so you can go straight to Try on.</li>
-        <li><strong>Loading:</strong> a result takes time, so the screen shows progress and what is happening.</li>
-      </ul>
-
-      <h2>The form is there if you want it</h2>
-      <p>For a more accurate fit, press Add details. You can do it before the first result or after it.</p>
-    </div>
-
-    <div class="shots three wrap">
-      <figure>
-        <figcaption>Height and weight</figcaption>
-        <a href="images/tryon-form-1.webp"><img src="images/tryon-form-1.webp" width="636" height="715" alt="Optional step 1 of 2: height and weight as ranges, with links to enter exact numbers" loading="lazy"></a>
-      </figure>
-      <figure>
-        <figcaption>Belly and chest</figcaption>
-        <a href="images/tryon-form-2.webp"><img src="images/tryon-form-2.webp" width="636" height="715" alt="Optional step 2 of 2: pictures of belly and chest shapes to pick from" loading="lazy"></a>
-      </figure>
-      <figure>
-        <figcaption>Saved</figcaption>
-        <a href="images/tryon-form-3.webp"><img src="images/tryon-form-3.webp" width="636" height="715" alt="Fit step showing the saved height, weight and fit, with an Edit button" loading="lazy"></a>
-      </figure>
-    </div>
-
-    <div class="text wrap">
-      <p>Many people do not know their exact numbers, so ranges are enough. For belly and chest, you pick a picture. You can skip both steps, and edit your answers later.</p>
-      <p><strong>What we gave up:</strong> the first result may use less information, so some people may need a second try.</p>
-
-      <h2>After the result</h2>
-      <p>You can drag a slider to compare before and after, or change your photo. You can also try another product without uploading again.</p>
-    </div>
-
-    <div class="shots three wrap">
-      <figure>
-        <figcaption>Try another product</figcaption>
-        <a href="images/tryon-another.webp"><img src="images/tryon-another.webp" width="475" height="640" alt="Panel to pick another product and try it on the same photo" loading="lazy"></a>
-      </figure>
-      <figure>
-        <figcaption>Say what looks wrong</figcaption>
-        <a href="images/tryon-feedback.webp"><img src="images/tryon-feedback.webp" width="475" height="640" alt="Feedback panel with Looks right and Looks off, and eight reasons to pick from" loading="lazy"></a>
-      </figure>
-      <figure>
-        <figcaption>Share the look</figcaption>
-        <a href="images/tryon-share.webp"><img src="images/tryon-share.webp" width="475" height="640" alt="Panel to share the image, download it or copy a link" loading="lazy"></a>
-      </figure>
-    </div>
-
-    <div class="text wrap">
-      <p>AI makes mistakes, so every result asks if it looks right. If not, you can pick a reason. "I don't like it" is hard to fix. "Face altered" tells the AI team where to look.</p>
-
-      <h2>On a phone</h2>
-      <p>It is the same flow, but the layout changes to fit a small screen.</p>
-      <ul>
-        <li><strong>Store:</strong> one product per row, not four, so the clothes stay easy to see.</li>
-        <li><strong>Try-on:</strong> the popup fills the whole screen, and the main button stays at the bottom.</li>
-        <li><strong>Result:</strong> your look comes first, with the other options below it.</li>
-      </ul>
-    </div>
-
-    <div class="shots three phones wrap">
-      <figure>
-        <figcaption>Store</figcaption>
-        <a href="images/tryon-phone-store.webp"><img src="images/tryon-phone-store.webp" width="780" height="1686" alt="Demo store on a phone, with one product per row" loading="lazy"></a>
-      </figure>
-      <figure>
-        <figcaption>Choose a fit</figcaption>
-        <a href="images/tryon-phone-fit.webp"><img src="images/tryon-phone-fit.webp" width="780" height="1686" alt="Fit step filling the phone screen, with the Try on button at the bottom" loading="lazy"></a>
-      </figure>
-      <figure>
-        <figcaption>Result</figcaption>
-        <a href="images/tryon-phone-result.webp"><img src="images/tryon-phone-result.webp" width="780" height="1686" alt="Before and after result on a phone, with other products below it" loading="lazy"></a>
-      </figure>
-    </div>
-
-    <div class="text wrap">
-      <h2>What we removed</h2>
-      <p>Early designs had size and color options. The AI did not use size yet, and we had no color data. A choice that changes nothing breaks trust, so we took both out.</p>
-
-      <h2>Then real people tried it</h2>
-      <p>Several people tested the demo. Some of the results for women were bad.</p>
-      <p>A bad picture of a shirt is a small problem. A bad picture of your own body is not. We turned off women's products while the AI team improves them, and the demo now offers men's tops only.</p>
-
-      <h2>Your photo should stay yours</h2>
-      <p>People give us a photo of their body, so where it goes matters. The first demo stored photos on our servers.</p>
-      <p>We decided to change that. We will delete the photo from our servers and keep a copy only in your own browser. You can still try another product without uploading again.</p>
-      <p><strong>What we give up:</strong> the AI team can no longer use these photos to improve results.</p>
-
-      <h2>How I built it</h2>
-      <p>A frontend developer set up the project structure. I built the rest step by step with AI tools, then fixed problems as they came up.</p>
-
-      <h2>Where it is now</h2>
-      <p>The demo is live. A result takes about 15 to 45 seconds, depending on the photo.</p>
-      <p>The photo storage change is decided, but not live yet.</p>
-      <p>I do not have usage numbers yet. Next I want to measure how many people who open try-on reach a result, and how many of them add body details. That will show if making the form optional was right.</p>
-
-      <h2>What I learned</h2>
-      <p>People give more when they have seen something worth improving. Show the value first, then ask.</p>
-      <p class="link"><a href="https://tryoutfit.flomerz.com/men">Try the live demo</a></p>
-      <p class="link"><a href="index.html#work">See my other work</a></p>
-    </div>
+    <section class="case-end" aria-label="Walkthrough">
+      <div class="band-inner">
+        <p>Want a walkthrough? <a href="mailto:saipal.designer@gmail.com?subject=Virtual%20try-on%20walkthrough">Email me.</a></p>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer wrap">
-    <p>Saipal Shahi, Kathmandu</p>
+  <footer id="contact" class="site-footer contact-footer wrap">
+    <h2 class="visually-hidden">Contact</h2>
+    <div>
+      <p class="footer-name">Saipal Shahi</p>
+      <p>Product designer, Kathmandu</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="mailto:saipal.designer@gmail.com">saipal.designer@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/saipalshahi/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="cv.html">CV</a></li>
+    </ul>
   </footer>
 </body>
 </html>

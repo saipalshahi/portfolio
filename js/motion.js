@@ -8,10 +8,11 @@
   /* 1. Tag elements to reveal. Siblings in one group get a stagger delay. */
   function tag(selector, kind, step, start) {
     document.querySelectorAll(selector).forEach(function (el) {
-      if (el.hasAttribute('data-reveal')) return;
+      // Skip if already tagged, or inside something that already fades in
+      if (el.hasAttribute('data-reveal') || (el.parentNode.closest && el.parentNode.closest('[data-reveal]'))) return;
       var i = Array.prototype.indexOf.call(el.parentNode.children, el);
       el.setAttribute('data-reveal', kind || '');
-      el.style.setProperty('--d', Math.min((start || 0) + i * (step || 0), 600) + 'ms');
+      el.style.setProperty('--d', (start || 0) + Math.min(i * (step || 0), 300) + 'ms');
     });
   }
 
@@ -28,15 +29,16 @@
   }
 
   tag('.case-head > *', '', 90);
-  tag('.project-image', 'image');
-  tag('.project-text > div > *, .project-text > *:not(div)', '', 80);
-  tag('.pair > div > *:not(.project-image)', '', 70);
-  tag('.section > h2, .section > div > *, .section > p', '', 90);
+  tag('.decision');
+  tag('.case-end');
+  tag('.work-heading');
+  tag('.card', '', 90);
+  tag('.section > h2, .section > div > *, .section > p, .section > figure', '', 90);
   tag('.jobs li', '', 90);
   tag('.text > *');
   tag('.shots > *', 'image', 110);
   tag('.cv > *', '', 30);
-  tag('.site-footer > *');
+  tag('.site-footer > *:not(.visually-hidden)');
 
   /* 2. Reveal when scrolled into view */
   var io = new IntersectionObserver(function (entries) {
@@ -48,15 +50,13 @@
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
   document.querySelectorAll('[data-reveal]').forEach(function (el) { io.observe(el); });
 
-  /* 3. Progress bar, header state, and image parallax: one rAF loop on scroll */
+  /* 3. Progress bar and header state: one rAF loop on scroll */
   var bar = document.createElement('div');
   bar.className = 'progress';
   bar.setAttribute('aria-hidden', 'true');
   document.body.appendChild(bar);
 
   var header = document.querySelector('.site-header');
-  var framed = document.querySelectorAll('.project-image.framed img, .shots.hero img');
-  var phones = document.querySelectorAll('.project-image.phone img');
   var lastY = window.scrollY, ticking = false;
 
   function update() {
@@ -73,20 +73,14 @@
     }
     lastY = y;
 
-    // Screenshots settle into place as they reach the middle of the screen
-    framed.forEach(function (img) {
-      var r = img.parentNode.getBoundingClientRect();
-      if (r.bottom < 0 || r.top > vh) return;
-      var p = Math.max(0, Math.min(1, (r.top + r.height / 2 - vh / 2) / vh));
-      img.style.setProperty('--py', (p * 48).toFixed(1) + 'px');
-    });
-    // Phones float gently against the scroll
-    phones.forEach(function (img) {
-      var r = img.parentNode.getBoundingClientRect();
-      if (r.bottom < 0 || r.top > vh) return;
-      var p = (r.top + r.height / 2 - vh / 2) / vh;
-      img.style.setProperty('--py', (p * -36).toFixed(1) + 'px');
-    });
+    // At the very bottom, show anything still waiting: the last items on a page
+    // can never scroll far enough up to trigger their reveal
+    if (max - y < 4) {
+      document.querySelectorAll('[data-reveal]:not(.in)').forEach(function (el) {
+        el.classList.add('in');
+        io.unobserve(el);
+      });
+    }
   }
 
   function onScroll() {
